@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebAssembly 3D Racer</title>
+    <style>
+        body { margin: 0; background: #111; color: #eee; font-family: monospace; }
+        #app { padding-top: 10px; }
+    </style>
+</head>
+<body>
+    <div id="app">Loading WebAssembly runtime...</div>
+    <script src="lib/three.min.js"></script>
+    <script src="lib/CopyShader.js"></script>
+    <script src="lib/LuminosityHighPassShader.js"></script>
+    <script src="lib/Pass.js"></script>
+    <script src="lib/ShaderPass.js"></script>
+    <script src="lib/MaskPass.js"></script>
+    <script src="lib/RenderPass.js"></script>
+    <script src="lib/EffectComposer.js"></script>
+    <script src="lib/UnrealBloomPass.js"></script>
+    <script src="lib/RGBELoader.js"></script>
+    <script src="lib/GLTFLoader.js"></script>
+    <script src="_framework/blazor.webassembly.js"></script>
+    <script src="renderer.js"></script>
+</body>
+</html>
